@@ -1,0 +1,74 @@
+BÀN GIAO CÔNG VIỆC – BẢNG HỘI NGHỊ AI (ICORE 2026 + NGOÀI ICORE)
+Ngày lập: 21/12/2026
+File kết quả: Hoi_nghi_AI_ICORE2026_2027.xlsx (repo GitHub lhaochen118-ship-it/Conference, nhánh claude/exciting-gauss-y8gi1c)
+
+======================================================================
+PHẦN 1 – TOÀN BỘ PROMPT CỦA NGƯỜI DÙNG (theo thứ tự)
+======================================================================
+1. "hãy tìm tất cả hội nghị AI rank A*/ workshop rank A* / A / B theo bảng xếp hạng ICORE. Có hạn nộp bài từ giờ đến tháng 12 năm sau. Lập thành bảng gồm các cột: tên hội nghị, chủ đề của hội nghị, hạn nộp bài, hạn trả kết quả,... Nếu chưa có lịch thì căn cứ lịch các năm trước để áng chừng. Sau đó gửi lại file excel. Chia thành các tab: A*/A/B. Các hội nghị trong cùng 1 tab thì xếp từ trên xuống dưới theo thứ tự hạn nộp bài sớm nhất đến trễ nhất. Tìm thật chính xác không được sót hội nghị nào."
+2. "bổ sung thêm 1 cột phí nộp hội nghị nữa"
+3. "đính kèm link vào cột: link nộp bài, link tới workshop, link tới trang chủ hội nghị, ..."
+4. "link tới thu phí hội nghị"
+5. "Hãy thêm cột phí nộp bài (VNĐ), chưa công bố thì ước tính dựa trên năm cũ. Thêm 2 tab workshop gồm workshop của tất cả hội nghị rank A* và rank A. Ví dụ: tất cả workshop của CVPR,..."
+6. "1. 1 hội nghị thường nhận khá nhiều chủ đề, bạn phải ghi đủ hết chủ đề không được sót gì hết. 2. Bỏ cột phí nộp bài, thêm cột phí đăng ký tác giả nếu nộp 2/3 bài 3. Thêm cột chủ đề, Thêm 2 cột phí đăng ký tác giả và phí đăng ký nếu nộp 2/3 bài cho tab workshop. 4. Kiểm tra Cột phí đăng ký tác giả nếu nộp 1 và nếu nộp 2/3/4 bài đã chính xác hết chưa ? ko được sót gì đâu đấy"
+7. "hãy mở rộng tìm kiếm ra nhiều trang web khác nữa xem sao."
+8. "tìm thêm chủ đề cho 330 workshop còn thiếu
+   Cột chủ đề, hãy làm 2 cột tiếng anh và tiếng việt luôn."
+9. "Thêm 1 Agent, tìm thêm các hội nghị ko được liệt trong hệ thống icore ranking, nhưng vẫn được đánh giá cao ở nơi khác, ví dụ: AMCIS, ICIS, ECIS, PACIS rank A"
+10. "kèm thêm workshop của chúng nữa nhé"
+11. "1. Làm tiếp công việc đi  2. thêm hội nghị ngoài ICORE vào file luôn nhé"
+12. "Thêm hội nghị hạng B"
+13. "Tìm phí còn thiếu cho DESRIST, Conf-IRM, CoRL. Đồng thời bổ sung 1 cột cho biết hội nghị có cho phép present online ko hay phải present in person."
+14. "Bổ sung cột present vào tất cả các bảng nhé"
+15. "Tìm quy định trình bày cho 21 hội nghị chưa rõ"
+16. "Viết hết prompt từ đầu đến giờ, và công việc còn lại chưa làm. Gửi 1 file txt cho tôi. Để tôi giao cho khung chat khác làm tiếp."
+
+======================================================================
+PHẦN 2 – HIỆN TRẠNG FILE EXCEL (đã làm xong)
+======================================================================
+Khung thời gian hạn nộp: 20/12/2026 – 31/12/2027. Trong mỗi tab, các dòng xếp theo hạn nộp tăng dần.
+Các tab:
+- A★ (18 dòng), A (29), B (61): hội nghị AI theo ICORE 2026. 30 cột: tên, rank, lĩnh vực, chủ đề tiếng Anh (nguyên văn CFP) và tiếng Việt (dịch máy NLLB-200 + bảng thuật ngữ), kỳ, hạn abstract/full, ngày báo kết quả, thời gian, địa điểm, phí ĐK tác giả 1/2/3/4 bài (VNĐ), phí sinh viên, quy định nhiều bài, căn cứ phí, tỉ lệ chấp nhận, trạng thái lịch, HÌNH THỨC TRÌNH BÀY (trực tiếp/online), các link (trang chủ, CFP, nộp bài, workshop, đăng ký/phí), nguồn link, ghi chú.
+- Workshop A★ (815), Workshop A (430): workshop của hội nghị A★/A. Gồm chủ đề tiếng Anh/tiếng Việt, hạn nộp (dự kiến), phí 1 bài và 2/3 bài, hình thức trình bày (suy ra theo hội nghị chính), link.
+- Ngoài ICORE (25 hội nghị): ICIS, ECIS, PACIS, AMCIS, HICSS, ISD, DESRIST, BIS, Bled, ICEB, Conf-IRM, EMCIS, dg.o, SIGMIS-CPR, GDN, PDC, IEEE ICEBE, MEDINFO, ICASSP, CoRL, BIBM, Hypertext, JCDL, UbiComp/ISWC, CICAI. Hạng lấy theo CORE 2018 (CORE đã loại hội nghị IS từ 2020) và theo CCF/THU/CAAI/Qualis. Các cột tương tự tab ICORE.
+- Workshop ngoài ICORE (272).
+- Ghi chú: giải thích màu sắc, nguồn, tỷ giá, cách ước tính, dịch máy và hình thức trình bày.
+Quy ước màu: xanh lá = chính thức; vàng = ước tính theo kỳ trước; cam = ước tính theo lịch chung/ước tính phí. Cột trình bày: cam = trực tiếp, xanh = online, vàng = kết hợp, xám = chưa rõ.
+Tỷ giá dùng: USD 26.300; EUR 30.500; GBP 35.300; AUD 17.400; NZD 15.500; CNY 3.880; JPY 175; SGD 20.300; CAD 19.200.
+
+======================================================================
+PHẦN 3 – CÔNG VIỆC CÒN LẠI / CHƯA LÀM / CẦN KIỂM TRA
+======================================================================
+A. Quy định trình bày (online hay trực tiếp) – 13 hội nghị còn "Chưa rõ quy định":
+   - ICORE: CADE, CP, ICLP, FOGA, MDAI, IVA, JELIA, RuleML+RR, Discovery Science, PRIMA, AJCAI.
+   - Ngoài ICORE: DESRIST, CICAI.
+   - Đã tra: trang các kỳ 2024–2026, chương trình, lời nói đầu LIPIcs (CP)/EPTCS (ICLP), trang Springer, EasyChair, FLoC 2026. Trang mdai.cat báo lỗi 502; trang PRIMA 2026 gần như trống.
+   - Gợi ý: email ban tổ chức, xem kỷ yếu kỳ gần nhất (lời nói đầu ghi "hybrid"), video/chương trình có phiên online.
+   - 3 kết luận chỉ dựa trên bằng chứng gián tiếp, nên xác minh lại: AIME, SIGMIS-CPR, SDM (đều đang ghi "trực tiếp").
+
+B. Chủ đề workshop: còn 59/1.245 workshop (tab Workshop A★/A) chưa có chủ đề (website lỗi, 404, bắt đăng nhập Google, chưa công bố CFP). Ví dụ: AmericasNLP, MisD (ICWSM), MODeM 2026, MIDAS, WOAH, AI-Driven Safe Aerial Robotics (ICRA), WIPAI (MM), LOVEU (CVPR), Agents in Interaction (CVPR), Big Model Adaptation (CVPR), FedVision (CVPR), HARVEST-Vision (WACV), LMRL (ICLR), StyleMatters (ACL), SIGHAN, DDS, KGMDSE, MHSM, AI-Enabled Learning at Scale (AIED)...
+   Ngoài ra, 487 workshop chỉ có đoạn mô tả phạm vi chứ không có danh sách topic. Có thể tìm thêm danh sách topic đầy đủ.
+
+C. Phí cần xác minh:
+   - DESRIST, Conf-IRM, CoRL: phí lấy theo kỳ 2025. Phí CoRL lấy từ nguồn bên thứ ba vì bảng giá chính thức là ảnh.
+   - ICEB: chỉ có phí xuất bản 220 USD, chưa có phí đăng ký.
+   - CICAI: trang phí ghi năm 2023.
+   - BIBM: cột phí 3/4 bài là suy luận (tổng phí cơ bản + phí thêm).
+   - SIGMIS-CPR, GDN, MEDINFO, ICEBE, dg.o, Hypertext, EMCIS, UbiComp: không ghi một lần đăng ký phủ mấy bài, nên cột 2/3/4 bài đang ghi "tối thiểu bằng phí 1 bài".
+   - Nhiều phí kỳ 2027 chưa công bố nên đang dùng mức kỳ trước. Khi kỳ mới công bố, cần cập nhật.
+
+D. Lịch cần cập nhật khi có CFP chính thức: các dòng có dấu "~" hoặc nền vàng (ước tính). Đặc biệt ICEB, EMCIS, Conf-IRM, hạn nộp IMWUT (UbiComp), nơi tổ chức JCDL 2027, PDC 2028, ECIS 2028, ICASSP 2028, HICSS-61.
+
+E. Dịch tiếng Việt: là dịch máy, đôi chỗ chưa sát thuật ngữ (ví dụ "early" → "sớm hơn", "perception" → "nhận thức", "LLM tác tử"). Nếu cần chất lượng cao: rà soát và hiệu đính cột tiếng Việt (cột tiếng Anh là chuẩn).
+
+F. Hạng: trang ICORE (portal.core.edu.au) bị lỗi 503 lúc kiểm tra. Việc đối chiếu "không có trong ICORE 2026" làm qua bản CSV công khai của CORE, nên có thể xác minh lại trên portal. Các ứng viên đã loại vì có trong ICORE: SIGIR, WWW, ECCV, RecSys, ECIR, CHI, CSCW, HRI, ISMB, VLDB, SIGMOD, ICDE, UMAP, ICSE, FSE, MobiCom, AIES. Bị loại vì không có hạng: FAccT, MLSys, WHICEB. Không có kỳ phù hợp/không xác minh được: IAIM, EC-Web, FSR, ACIS.
+
+G. Workshop: cột hình thức trình bày ở tab workshop là SUY RA theo hội nghị chính. Nếu cần chính xác, phải kiểm tra từng website workshop.
+
+======================================================================
+PHẦN 4 – LƯU Ý KỸ THUẬT CHO KHUNG CHAT MỚI
+======================================================================
+- Repo hiện chỉ lưu file Excel. Các script, dữ liệu trung gian (JSON chủ đề, phí, cache dịch, crawler) nằm trong thư mục tạm của phiên cũ và KHÔNG được chuyển sang phiên mới. Phiên mới nên sửa trực tiếp file Excel bằng openpyxl, giữ đúng cấu trúc cột và màu như mô tả ở Phần 2.
+- Khi sửa: giữ nguyên thứ tự sắp xếp theo hạn nộp, giữ quy ước màu, cập nhật tab "Ghi chú" nếu thay đổi số liệu/nguồn.
+- Cột trình bày: A★/A/B là cột 23; Ngoài ICORE là cột 24; Workshop A★/A là cột 13; Workshop ngoài ICORE là cột 10.
+- Một số trang hội nghị chặn truy cập tự động; Bing/DuckDuckGo qua script và web.archive.org bị chặn trong môi trường cũ.
